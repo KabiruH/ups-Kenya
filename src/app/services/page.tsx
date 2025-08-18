@@ -264,17 +264,23 @@ export default function ServicesPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-ups-blue-500 via-primary to-ups-green-500 text-white overflow-hidden">
+      <section className="relative bg-gradient-to-br from-ups-blue-500 via-primary to-ups-green-500 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 text-white overflow-hidden">
         {/* Animated Background */}
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white rounded-full mix-blend-soft-light animate-pulse"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-yellow-300 rounded-full mix-blend-soft-light animate-pulse delay-1000"></div>
+        <div className="absolute inset-0 opacity-20 dark:opacity-30">
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white dark:bg-ups-green-400 rounded-full mix-blend-soft-light animate-pulse"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-yellow-300 dark:bg-primary rounded-full mix-blend-soft-light animate-pulse delay-1000"></div>
+        </div>
+
+        {/* Dark Mode Glowing Circles */}
+        <div className="hidden dark:block absolute inset-0 opacity-40">
+          <div className="absolute top-32 right-32 w-72 h-72 border-2 border-ups-green-400 rounded-full animate-pulse" style={{boxShadow: '0 0 80px rgba(34, 197, 94, 0.2)'}}></div>
+          <div className="absolute bottom-40 left-40 w-48 h-48 border border-primary rounded-full animate-pulse delay-700" style={{boxShadow: '0 0 60px rgba(56, 189, 248, 0.15)'}}></div>
         </div>
 
         <div className="relative container-custom section-padding">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3 mb-6">
-              <Star className="w-5 h-5 text-yellow-300" />
+            <div className="inline-flex items-center gap-2 bg-white/20 dark:bg-gray-800/40 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-white/10 dark:border-ups-green-400/20">
+              <Star className="w-5 h-5 text-yellow-300 dark:text-ups-green-400" />
               <span className="font-semibold">Complete Planning & Environmental Solutions</span>
             </div>
 
@@ -285,26 +291,26 @@ export default function ServicesPage() {
               </span>
             </h1>
 
-            <p className="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-blue-100 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
               From master planning to environmental compliance, we provide comprehensive solutions 
               for all your development needs in Nairobi and beyond.
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <div className="text-2xl font-bold text-yellow-300">6</div>
+              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
+                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">6</div>
                 <div className="text-sm">Core Services</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <div className="text-2xl font-bold text-yellow-300">500+</div>
+              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
+                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">500+</div>
                 <div className="text-sm">Projects</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <div className="text-2xl font-bold text-yellow-300">100%</div>
+              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
+                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">100%</div>
                 <div className="text-sm">Compliance</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <div className="text-2xl font-bold text-yellow-300">24/7</div>
+              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
+                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">24/7</div>
                 <div className="text-sm">Support</div>
               </div>
             </div>
@@ -321,13 +327,13 @@ export default function ServicesPage() {
       </section>
 
       {/* Services Grid */}
-      <section id="services" className="section-padding bg-gray-50">
+      <section id="services" className="section-padding bg-gray-50 dark:bg-gray-900">
         <div className="container-custom">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
               Complete Service Portfolio
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
               Everything you need for successful development projects, from initial planning to final approvals
             </p>
           </div>
@@ -337,7 +343,7 @@ export default function ServicesPage() {
               <div
                 key={service.id}
                 id={service.id}
-                className="group bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 hover:-translate-y-1"
+                className="group bg-white dark:bg-gray-800 rounded-3xl shadow-xl hover:shadow-2xl dark:hover:shadow-ups-green-500/10 transition-all duration-500 overflow-hidden border border-gray-100 dark:border-gray-700 hover:-translate-y-1"
               >
                 {/* Header */}
                 <div className={`bg-gradient-to-r ${service.gradient} text-white p-8`}>
@@ -354,29 +360,29 @@ export default function ServicesPage() {
                 {/* Content */}
                 <div className="p-8">
                   {/* Quick Info */}
-                  <div className="grid grid-cols-3 gap-4 mb-6 p-4 bg-gray-50 rounded-xl">
+                  <div className="grid grid-cols-3 gap-4 mb-6 p-4 bg-gray-50 dark:bg-gray-700 rounded-xl">
                     <div className="text-center">
                       <div className="font-bold text-primary">{service.pricing}</div>
-                      <div className="text-xs text-gray-600">Starting Price</div>
+                      <div className="text-xs text-gray-600 dark:text-gray-400">Starting Price</div>
                     </div>
                     <div className="text-center">
                       <div className="font-bold text-ups-green-600">{service.timeline}</div>
-                      <div className="text-xs text-gray-600">Timeline</div>
+                      <div className="text-xs text-gray-600 dark:text-gray-400">Timeline</div>
                     </div>
                     <div className="text-center">
-                      <div className="font-bold text-ups-blue-600">Certified</div>
-                      <div className="text-xs text-gray-600">Professionals</div>
+                      <div className="font-bold text-ups-blue-600 dark:text-ups-blue-400">Certified</div>
+                      <div className="text-xs text-gray-600 dark:text-gray-400">Professionals</div>
                     </div>
                   </div>
 
                   {/* Features */}
                   <div className="mb-6">
-                    <h4 className="font-semibold text-gray-900 mb-3">What's Included:</h4>
+                    <h4 className="font-semibold text-gray-900 dark:text-white mb-3">What's Included:</h4>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
                       {service.features.map((feature, idx) => (
                         <div key={idx} className="flex items-center gap-2">
                           <CheckCircle className="w-4 h-4 text-ups-green-500 flex-shrink-0" />
-                          <span className="text-sm text-gray-700">{feature}</span>
+                          <span className="text-sm text-gray-700 dark:text-gray-300">{feature}</span>
                         </div>
                       ))}
                     </div>
@@ -384,12 +390,12 @@ export default function ServicesPage() {
 
                   {/* Benefits */}
                   <div className="mb-6">
-                    <h4 className="font-semibold text-gray-900 mb-3">Key Benefits:</h4>
+                    <h4 className="font-semibold text-gray-900 dark:text-white mb-3">Key Benefits:</h4>
                     <div className="grid grid-cols-2 gap-2">
                       {service.benefits.map((benefit, idx) => (
                         <div key={idx} className="flex items-center gap-2">
                           <Zap className="w-4 h-4 text-primary flex-shrink-0" />
-                          <span className="text-sm text-gray-700">{benefit}</span>
+                          <span className="text-sm text-gray-700 dark:text-gray-300">{benefit}</span>
                         </div>
                       ))}
                     </div>
@@ -405,7 +411,7 @@ export default function ServicesPage() {
                     </Link>
                     <Link
                       href="/contact"
-                      className="flex-1 border-2 border-primary text-primary px-6 py-3 rounded-full font-semibold text-center hover:bg-primary hover:text-white transition-colors"
+                      className="flex-1 border-2 border-primary text-primary dark:text-primary px-6 py-3 rounded-full font-semibold text-center hover:bg-primary hover:text-white dark:hover:text-white transition-colors"
                     >
                       Learn More
                     </Link>
@@ -418,13 +424,13 @@ export default function ServicesPage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white dark:bg-gray-900">
         <div className="container-custom">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
               Why Choose UPS Consulting?
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
               We combine technical expertise with local knowledge to deliver exceptional results
             </p>
           </div>
@@ -433,13 +439,13 @@ export default function ServicesPage() {
             {whyChooseUs.map((item, index) => (
               <div
                 key={index}
-                className="group text-center p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                className="group text-center p-8 rounded-2xl border border-gray-100 dark:border-gray-700 hover:shadow-lg dark:hover:shadow-ups-green-500/10 transition-all duration-300 hover:-translate-y-1 bg-white dark:bg-gray-800"
               >
-                <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-colors">
+                <div className="w-16 h-16 bg-primary/10 dark:bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 dark:group-hover:bg-primary/30 transition-colors">
                   <item.icon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-lg font-bold text-gray-900 mb-3">{item.title}</h3>
-                <p className="text-gray-600">{item.description}</p>
+                <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-3">{item.title}</h3>
+                <p className="text-gray-600 dark:text-gray-300">{item.description}</p>
               </div>
             ))}
           </div>
@@ -447,13 +453,13 @@ export default function ServicesPage() {
       </section>
 
       {/* Testimonials */}
-      <section className="section-padding bg-gray-50">
+      <section className="section-padding bg-gray-50 dark:bg-gray-900">
         <div className="container-custom">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
               What Our Clients Say
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-gray-600 dark:text-gray-300">
               Real feedback from satisfied clients across Nairobi and Central Kenya
             </p>
           </div>
@@ -462,17 +468,17 @@ export default function ServicesPage() {
             {testimonials.map((testimonial, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow"
+                className="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl dark:hover:shadow-ups-green-500/10 transition-shadow border border-gray-100 dark:border-gray-700"
               >
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
                     <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
                   ))}
                 </div>
-                <p className="text-gray-700 mb-6 leading-relaxed">"{testimonial.content}"</p>
+                <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">"{testimonial.content}"</p>
                 <div>
-                  <div className="font-semibold text-gray-900">{testimonial.name}</div>
-                  <div className="text-sm text-gray-600">{testimonial.role}</div>
+                  <div className="font-semibold text-gray-900 dark:text-white">{testimonial.name}</div>
+                  <div className="text-sm text-gray-600 dark:text-gray-400">{testimonial.role}</div>
                   <div className="text-sm text-primary">{testimonial.company}</div>
                 </div>
               </div>
