@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UPS Consulting Ltd - Professional Website
 
-## Getting Started
+A modern, responsive website for UPS Consulting Ltd, a leading physical planning, GIS specialists, and land surveying consultancy based in Ruiru, Kenya.
 
-First, run the development server:
+## 🌟 **Features**
 
+### **Modern Design**
+- ✅ **Mobile-first responsive design** - Optimized for all devices
+- ✅ **Dark/Light mode toggle** - Complete theme switching system
+- ✅ **Professional UI/UX** - Clean, modern interface with UPS branding
+- ✅ **Smooth animations** - Engaging hover effects and transitions
+- ✅ **Accessible design** - WCAG compliant with proper contrast ratios
+
+### **Technical Stack**
+- ⚡ **Next.js 14+** with App Router
+- 🎨 **Tailwind CSS v4** for styling
+- 🔧 **shadcn/ui** components
+- 📱 **Mobile-optimized** performance
+- 🌙 **Complete dark mode** support
+- 🔍 **SEO optimized** for Nairobi market
+
+### **Pages & Functionality**
+- 🏠 **Homepage** - Hero section, services overview, company highlights
+- 📖 **About Us** - Company timeline (2017-2024), team profiles, mission/vision
+- 🛠️ **Services** - Detailed service descriptions with pricing and timelines
+- 📞 **Contact** - Multiple contact methods, comprehensive quote form, FAQ
+- 🌐 **Professional header/footer** - Consistent navigation and branding
+
+## 🚀 **Getting Started**
+
+### **Prerequisites**
+- Node.js 18+ 
+- npm or yarn
+- Git
+
+### **Installation**
 ```bash
+# Clone the repository
+git clone https://github.com/kabiruH/ups-consulting-website.git
+
+# Navigate to project directory
+cd ups-consulting-website
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### **Environment Setup**
+Create a `.env.local` file in the root directory:
+```env
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### **Available Scripts**
+```bash
+# Development server
+npm run dev
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Build for production
+npm run build
 
-## Learn More
+# Start production server
+npm start
 
-To learn more about Next.js, take a look at the following resources:
+# Export static site
+npm run export
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Lint code
+npm run lint
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### **Logo Usage**
+- UPS abbreviation in gradient badge
+- Consistent positioning in header
+- Mobile-responsive scaling
 
-## Deploy on Vercel
+## 🔧 **Development Notes**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### **Key Components**
+- **Dark Mode System:** Complete theme switching with localStorage persistence
+- **Mobile Navigation:** Collapsible menu with smooth animations
+- **Contact Form:** Comprehensive quote request with form validation
+- **SEO Optimization:** Structured data and meta tags for Nairobi market
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### **Performance Optimizations**
+- Static site generation for fast loading
+- Optimized images and assets
+- Efficient CSS with Tailwind purging
+- Mobile-first responsive design
+
+### **Browser Support**
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)
+
+## 📈 **SEO Strategy**
+
+### **Target Keywords**
+- Physical Planning Nairobi
+- GIS Specialists Kenya  
+- EIA Services Nairobi
+- Land Surveyors Ruiru
+- Environmental Audit Kenya
+- Master Plans Nairobi
+
+### **Local SEO**
+- Google My Business optimization
+- Local directory listings
+- Nairobi metropolitan area targeting
+- County-specific landing pages
+
+## 🚀 **Deployment**
+
+### **Static Export**
+```bash
+# Build static site
+npm run build
+
+# Export static files
+npm run export
+
+## 📝 **License**
+
+© 2024 UPS Consulting Ltd. All rights reserved.
+
+Website developed by Ubiru Technologies for UPS Consulting Ltd. Unauthorized reproduction or distribution is prohibited.
+
+---
+
+## 🔄 **Version History**
+
+- **v1.0** (2024) - Initial website launch
+- **v1.1** (2024) - Dark mode implementation
+- **v1.2** (2024) - Contact form enhancements
+- **v1.3** (2024) - SEO optimizations
+
+---
+
+**Next Review:** March 2025
