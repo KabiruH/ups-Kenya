@@ -15,26 +15,6 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
-      {/* Top contact bar */}
-      <div className="border-b bg-primary/5">
-        <div className="container-custom">
-          <div className="flex h-10 items-center justify-between text-sm">
-            <div className="hidden md:flex items-center gap-6">
-              <div className="flex items-center gap-2 text-muted-foreground">
-                <Mail className="h-4 w-4" />
-                <span>{SITE_CONFIG.links.email}</span>
-              </div>
-              <div className="flex items-center gap-2 text-muted-foreground">
-                <Phone className="h-4 w-4" />
-                <span>{SITE_CONFIG.links.phone}</span>
-              </div>
-            </div>
-            <div className="text-muted-foreground text-xs">
-              Physical Planning • GIS Specialists • Land Surveyors
-            </div>
-          </div>
-        </div>
-      </div>
 
       {/* Main header */}
       <div className="container-custom">
