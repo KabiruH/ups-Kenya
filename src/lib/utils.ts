@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
   ogImage: "/images/og-image.jpg",
   links: {
     email: "info@upsconsulting.co.ke", // Update with actual email
-    phone: "+254 712 571 118", // Update with actual phone
+    phone: "+254 714 259 968", // Update with actual phone
     address: "Ruiru Town, CK Business Center, 4th Floor Room No 165"
   },
   location: {

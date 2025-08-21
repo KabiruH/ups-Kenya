@@ -1,20 +1,23 @@
 'use client'
 
-import type { Metadata } from 'next'
 import { useState } from 'react'
-import Link from 'next/link'
 import { MapPin, Phone, Mail, Clock, Send, CheckCircle, Star, ArrowRight, MessageSquare, Calendar, FileText, Zap } from 'lucide-react'
-import { SITE_CONFIG, SERVICES } from '@/lib/utils'
 
+// Mock SITE_CONFIG for the demo
+const SITE_CONFIG = {
+    links: {
+        address: "CK Business Center"
+    }
+}
 
 const contactMethods = [
     {
         icon: Phone,
         title: 'Call Us Directly',
         description: 'Speak with our experts immediately',
-        value: '+254 712 571 118',
-        action: 'tel:+254712571118',
-        gradient: 'from-ups-blue-500 to-ups-blue-600',
+        value: '+254 714 259 968',
+        action: 'tel:+254714259968',
+        gradient: 'from-gray-700 to-gray-800',
         available: 'Mon-Fri: 8AM-6PM'
     },
     {
@@ -23,16 +26,16 @@ const contactMethods = [
         description: 'Send us your project details',
         value: 'info@upsconsulting.co.ke',
         action: 'mailto:info@upsconsulting.co.ke',
-        gradient: 'from-ups-green-500 to-ups-green-600',
+        gradient: 'from-gray-600 to-gray-700',
         available: '24/7 Response'
     },
     {
         icon: MessageSquare,
         title: 'WhatsApp Chat',
         description: 'Quick chat for instant responses',
-        value: '+254 712 571 118',
-        action: 'https://wa.me/254712571118',
-        gradient: 'from-primary to-ups-blue-500',
+        value: '+254 714 259 968',
+        action: 'https://wa.me/254714259968',
+        gradient: 'from-black to-gray-700',
         available: 'Mon-Sat: 8AM-8PM'
     },
     {
@@ -41,7 +44,7 @@ const contactMethods = [
         description: 'Meet our team in person',
         value: 'Ruiru Town, CK Business Center',
         action: 'https://www.google.com/maps/dir//64065,+Ruiru/@-1.1479347,36.8778927,12z/data=!4m8!4m7!1m0!1m5!1m1!1s0x182f47d2bfad3edf:0x4070d26092f07db3!2m2!1d36.9602622!2d-1.1479389?entry=ttu&g_ep=EgoyMDI1MDgxMy4wIKXMDSoASAFQAw%3D%3D',
-        gradient: 'from-ups-green-600 to-primary',
+        gradient: 'from-gray-800 to-black',
         available: 'Mon-Fri: 8AM-5PM'
     }
 ]
@@ -95,12 +98,12 @@ export default function ContactPage() {
     const [isSubmitting, setIsSubmitting] = useState(false)
     const [isSubmitted, setIsSubmitted] = useState(false)
 
-    const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    const handleInputChange = (e: { target: { name: any; value: any } }) => {
         const { name, value } = e.target
         setFormData(prev => ({ ...prev, [name]: value }))
     }
 
-    const handleSubmit = async (e: React.FormEvent) => {
+    const handleSubmit = async (e: { preventDefault: () => void }) => {
         e.preventDefault()
         setIsSubmitting(true)
 
@@ -123,52 +126,52 @@ export default function ContactPage() {
     return (
         <div className="min-h-screen">
             {/* Hero Section */}
-            <section className="relative bg-gradient-to-br from-ups-blue-500 via-primary to-ups-green-500 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 text-white overflow-hidden">
-                <div className="absolute inset-0 opacity-20">
+            <section className="relative bg-gradient-to-br from-gray-900 via-black to-gray-800 dark:from-gray-900 dark:via-black dark:to-gray-800 text-white overflow-hidden">
+                <div className="absolute inset-0 opacity-10">
                     <div className="absolute top-1/4 right-1/4 w-80 h-80 bg-white rounded-full mix-blend-soft-light animate-pulse"></div>
-                    <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-yellow-300 rounded-full mix-blend-soft-light animate-pulse delay-1000"></div>
+                    <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-gray-400 rounded-full mix-blend-soft-light animate-pulse delay-1000"></div>
                 </div>
 
-                <div className="relative container-custom section-padding">
+                <div className="relative max-w-7xl mx-auto px-4 py-24 sm:px-6 lg:px-8">
                     <div className="max-w-4xl mx-auto text-center">
-                        <div className="inline-flex items-center gap-2 bg-white/20 dark:bg-gray-800/40 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-white/10 dark:border-ups-green-400/20">
-                            <Star className="w-5 h-5 text-yellow-300" />
+                        <div className="inline-flex items-center gap-2 bg-white/10 dark:bg-gray-800/40 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-white/20 dark:border-gray-600/30">
+                            <Star className="w-5 h-5 text-white" />
                             <span className="font-semibold">Free Consultation & Quote Available</span>
                         </div>
 
                         <h1 className="text-4xl md:text-6xl font-bold mb-6">
                             <span className="block">Let's Bring Your</span>
-                            <span className="block bg-gradient-to-r from-yellow-300 to-green-300 bg-clip-text text-transparent">
+                            <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
                                 Project to Life
                             </span>
                         </h1>
 
-                        <p className="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                        <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
                             Ready to start your development project? Get expert consultation and a detailed quote
                             from Nairobi's leading planning and environmental specialists.
                         </p>
 
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-                            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                                <Zap className="w-6 h-6 text-yellow-300 mx-auto mb-2" />
+                            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
+                                <Zap className="w-6 h-6 text-white mx-auto mb-2" />
                                 <div className="font-semibold">Quick Response</div>
-                                <div className="text-sm text-blue-100">Within 2 hours</div>
+                                <div className="text-sm text-gray-300">Within 2 hours</div>
                             </div>
-                            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                                <FileText className="w-6 h-6 text-yellow-300 mx-auto mb-2" />
+                            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
+                                <FileText className="w-6 h-6 text-white mx-auto mb-2" />
                                 <div className="font-semibold">Free Quote</div>
-                                <div className="text-sm text-blue-100">Detailed proposal</div>
+                                <div className="text-sm text-gray-300">Detailed proposal</div>
                             </div>
-                            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                                <CheckCircle className="w-6 h-6 text-yellow-300 mx-auto mb-2" />
+                            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
+                                <CheckCircle className="w-6 h-6 text-white mx-auto mb-2" />
                                 <div className="font-semibold">Expert Advice</div>
-                                <div className="text-sm text-blue-100">Professional guidance</div>
+                                <div className="text-sm text-gray-300">Professional guidance</div>
                             </div>
                         </div>
 
                         <a
                             href="#contact-form"
-                            className="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-colors shadow-lg"
+                            className="inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-200 transition-colors shadow-lg"
                         >
                             Get Your Free Quote
                             <ArrowRight className="w-5 h-5" />
@@ -178,8 +181,8 @@ export default function ContactPage() {
             </section>
 
             {/* Contact Methods */}
-            <section className="section-padding bg-gray-50 dark:bg-gray-900">
-                <div className="container-custom">
+            <section className="py-24 bg-gray-100 dark:bg-gray-900">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
                         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
                             Multiple Ways to Reach Us
@@ -194,28 +197,27 @@ export default function ContactPage() {
                             <a
                                 key={index}
                                 href={method.action}
-                                className="group block bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:hover:shadow-ups-green-500/10 transition-all duration-300 hover:-translate-y-2 border border-gray-100 dark:border-gray-700"
+                                className="group block bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-xl dark:hover:shadow-gray-700/20 transition-all duration-300 hover:-translate-y-2 border border-gray-200 dark:border-gray-700"
                             >
                                 <div className={`w-12 h-12 bg-gradient-to-r ${method.gradient} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
                                     <method.icon className="w-6 h-6 text-white" />
                                 </div>
                                 <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">{method.title}</h3>
                                 <p className="text-gray-600 dark:text-gray-300 text-sm mb-3">{method.description}</p>
-                                <p className="font-semibold text-primary mb-2">{method.value}</p>
+                                <p className="font-semibold text-black dark:text-white mb-2">{method.value}</p>
                                 <p className="text-xs text-gray-500 dark:text-gray-400">{method.available}</p>
-
                             </a>
                         ))}
                     </div>
 
                     {/* Office Information */}
-                    <div className="bg-white dark:bg-gray-800 rounded-3xl shadow-xl p-8 border border-gray-100 dark:border-gray-700">
+                    <div className="bg-white dark:bg-gray-800 rounded-3xl shadow-xl p-8 border border-gray-200 dark:border-gray-700">
                         <div className="grid lg:grid-cols-2 gap-8 items-center">
                             <div>
                                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">Visit Our Office</h3>
                                 <div className="space-y-4">
                                     <div className="flex items-start gap-3">
-                                        <MapPin className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+                                        <MapPin className="w-5 h-5 text-black dark:text-white mt-1 flex-shrink-0" />
                                         <div>
                                             <p className="font-semibold text-gray-900 dark:text-white">Address</p>
                                             <p className="text-gray-600 dark:text-gray-300">{SITE_CONFIG.links.address}</p>
@@ -224,7 +226,7 @@ export default function ContactPage() {
                                     </div>
 
                                     <div className="flex items-center gap-3">
-                                        <Clock className="w-5 h-5 text-ups-green-500 flex-shrink-0" />
+                                        <Clock className="w-5 h-5 text-gray-700 dark:text-gray-300 flex-shrink-0" />
                                         <div>
                                             <p className="font-semibold text-gray-900 dark:text-white">Office Hours</p>
                                             <p className="text-gray-600 dark:text-gray-300">Monday - Friday: 8:00 AM - 6:00 PM</p>
@@ -238,7 +240,7 @@ export default function ContactPage() {
                                             href="https://www.google.com/maps/place/UPS+CONSULTING+LTD-Physical+Planner,GIS+Specialists+and+Land+surveyors/@-1.1478451,36.960174,21z/data=!4m14!1m7!3m6!1s0x182f47d2bfad3edf:0x4070d26092f07db3!2sUPS+CONSULTING+LTD-Physical+Planner,GIS+Specialists+and+Land+surveyors!8m2!3d-1.1479359!4d36.9602947!16s%2Fg%2F11lgxvryfx!3m5!1s0x182f47d2bfad3edf:0x4070d26092f07db3!8m2!3d-1.1479359!4d36.9602947!16s%2Fg%2F11lgxvryfx?entry=ttu&g_ep=EgoyMDI1MDgxMy4wIKXMDSoASAFQAw%3D%3D"
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="inline-flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary/90 transition-colors"
+                                            className="inline-flex items-center gap-2 bg-black dark:bg-white text-white dark:text-black px-6 py-3 rounded-full font-semibold hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors"
                                         >
                                             Get Directions
                                             <ArrowRight className="w-4 h-4" />
@@ -248,8 +250,8 @@ export default function ContactPage() {
                             </div>
 
                             <div className="bg-gray-100 dark:bg-gray-700 rounded-2xl p-6 text-center">
-                                <div className="w-20 h-20 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4">
-                                    <MapPin className="w-10 h-10 text-white" />
+                                <div className="w-20 h-20 bg-black dark:bg-white rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <MapPin className="w-10 h-10 text-white dark:text-black" />
                                 </div>
                                 <h4 className="text-lg font-bold text-gray-900 dark:text-white mb-2">Easy to Find</h4>
                                 <p className="text-gray-600 dark:text-gray-300 mb-4">
@@ -265,8 +267,8 @@ export default function ContactPage() {
             </section>
 
             {/* Contact Form */}
-            <section id="contact-form" className="section-padding bg-white dark:bg-gray-900">
-                <div className="container-custom">
+            <section id="contact-form" className="py-24 bg-white dark:bg-gray-900">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="max-w-4xl mx-auto">
                         <div className="text-center mb-12">
                             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
@@ -278,18 +280,18 @@ export default function ContactPage() {
                         </div>
 
                         {isSubmitted ? (
-                            <div className="bg-ups-green-50 border border-ups-green-200 rounded-2xl p-8 text-center">
-                                <CheckCircle className="w-16 h-16 text-ups-green-500 mx-auto mb-4" />
-                                <h3 className="text-2xl font-bold text-ups-green-800 mb-2">Thank You!</h3>
-                                <p className="text-ups-green-700 mb-4">
+                            <div className="bg-gray-50 border border-gray-300 dark:bg-gray-800 dark:border-gray-600 rounded-2xl p-8 text-center">
+                                <CheckCircle className="w-16 h-16 text-gray-700 dark:text-gray-300 mx-auto mb-4" />
+                                <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Thank You!</h3>
+                                <p className="text-gray-700 dark:text-gray-300 mb-4">
                                     Your message has been sent successfully. We'll get back to you within 2 hours.
                                 </p>
-                                <p className="text-sm text-ups-green-600">
+                                <p className="text-sm text-gray-600 dark:text-gray-400">
                                     Check your email for a confirmation and next steps.
                                 </p>
                             </div>
                         ) : (
-                            <form onSubmit={handleSubmit} className="bg-gray-50 dark:bg-gray-800 rounded-3xl p-8 shadow-lg border border-gray-100 dark:border-gray-700">
+                            <form onSubmit={handleSubmit} className="bg-gray-50 dark:bg-gray-800 rounded-3xl p-8 shadow-lg border border-gray-200 dark:border-gray-700">
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                                     {/* Personal Information */}
                                     <div>
@@ -302,7 +304,7 @@ export default function ContactPage() {
                                             value={formData.name}
                                             onChange={handleInputChange}
                                             required
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                             placeholder="Enter your full name"
                                         />
                                     </div>
@@ -317,7 +319,7 @@ export default function ContactPage() {
                                             value={formData.email}
                                             onChange={handleInputChange}
                                             required
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                             placeholder="your.email@example.com"
                                         />
                                     </div>
@@ -332,7 +334,7 @@ export default function ContactPage() {
                                             value={formData.phone}
                                             onChange={handleInputChange}
                                             required
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                             placeholder="+254 XXX XXX XXX"
                                         />
                                     </div>
@@ -346,7 +348,7 @@ export default function ContactPage() {
                                             name="company"
                                             value={formData.company}
                                             onChange={handleInputChange}
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                             placeholder="Your company name"
                                         />
                                     </div>
@@ -361,7 +363,7 @@ export default function ContactPage() {
                                             value={formData.service}
                                             onChange={handleInputChange}
                                             required
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                         >
                                             <option value="">Select a service</option>
                                             {serviceOptions.map(option => (
@@ -380,7 +382,7 @@ export default function ContactPage() {
                                             name="projectType"
                                             value={formData.projectType}
                                             onChange={handleInputChange}
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                         >
                                             <option value="">Select project type</option>
                                             {projectTypes.map(type => (
@@ -397,7 +399,7 @@ export default function ContactPage() {
                                             name="budget"
                                             value={formData.budget}
                                             onChange={handleInputChange}
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                         >
                                             <option value="">Select budget range</option>
                                             {budgetRanges.map(range => (
@@ -415,7 +417,7 @@ export default function ContactPage() {
                                             name="timeline"
                                             value={formData.timeline}
                                             onChange={handleInputChange}
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                             placeholder="When do you need this completed?"
                                         />
                                     </div>
@@ -429,7 +431,7 @@ export default function ContactPage() {
                                             name="location"
                                             value={formData.location}
                                             onChange={handleInputChange}
-                                            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                            className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                             placeholder="Where is your project located?"
                                         />
                                     </div>
@@ -446,7 +448,7 @@ export default function ContactPage() {
                                         onChange={handleInputChange}
                                         required
                                         rows={5}
-                                        className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors resize-none"
+                                        className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors resize-none"
                                         placeholder="Please describe your project in detail. Include any specific requirements, challenges, or questions you have..."
                                     ></textarea>
                                 </div>
@@ -460,7 +462,7 @@ export default function ContactPage() {
                                         name="hearAbout"
                                         value={formData.hearAbout}
                                         onChange={handleInputChange}
-                                        className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                        className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:border-black dark:focus:border-white focus:ring-2 focus:ring-black/20 dark:focus:ring-white/20 outline-none transition-colors"
                                     >
                                         <option value="">Please select</option>
                                         <option value="google">Google Search</option>
@@ -477,11 +479,11 @@ export default function ContactPage() {
                                     <button
                                         type="submit"
                                         disabled={isSubmitting}
-                                        className="inline-flex items-center gap-3 bg-gradient-to-r from-primary to-ups-green-500 text-white px-8 py-4 rounded-full font-semibold text-lg hover:from-primary/90 hover:to-ups-green-500/90 transition-all duration-300 shadow-lg hover:shadow-xl disabled:opacity-70 disabled:cursor-not-allowed"
+                                        className="inline-flex items-center gap-3 bg-gradient-to-r from-black to-gray-700 dark:from-white dark:to-gray-300 text-white dark:text-black px-8 py-4 rounded-full font-semibold text-lg hover:from-gray-800 hover:to-gray-600 dark:hover:from-gray-200 dark:hover:to-gray-100 transition-all duration-300 shadow-lg hover:shadow-xl disabled:opacity-70 disabled:cursor-not-allowed"
                                     >
                                         {isSubmitting ? (
                                             <>
-                                                <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
+                                                <div className="w-5 h-5 border-2 border-white dark:border-black border-t-transparent rounded-full animate-spin"></div>
                                                 Sending Message...
                                             </>
                                         ) : (
@@ -492,7 +494,7 @@ export default function ContactPage() {
                                         )}
                                     </button>
 
-                                    <p className="text-sm text-gray-500 mt-4">
+                                    <p className="text-sm text-gray-500 dark:text-gray-400 mt-4">
                                         We'll respond within 2 hours during business hours
                                     </p>
                                 </div>
@@ -503,8 +505,8 @@ export default function ContactPage() {
             </section>
 
             {/* FAQ Section */}
-            <section className="section-padding bg-gray-50 dark:bg-gray-900">
-                <div className="container-custom">
+            <section className="py-24 bg-gray-100 dark:bg-gray-900">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
                             Frequently Asked Questions
@@ -537,7 +539,7 @@ export default function ContactPage() {
                                 a: "Absolutely! We are fully NEMA licensed and all our environmental services meet or exceed NEMA requirements. We guarantee 100% regulatory compliance."
                             }
                         ].map((faq, index) => (
-                            <div key={index} className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-100 dark:border-gray-700">
+                            <div key={index} className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
                                 <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-3">{faq.q}</h3>
                                 <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{faq.a}</p>
                             </div>

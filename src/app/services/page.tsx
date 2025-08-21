@@ -15,7 +15,6 @@ const services = [
     subtitle: 'Comprehensive Development Planning',
     description: 'Transform your vision into reality with our expert physical planning services. From residential developments to commercial complexes, we create sustainable master plans that comply with all regulations.',
     icon: '🏗️',
-    gradient: 'from-ups-blue-500 to-ups-blue-600',
     features: [
       'Residential & Commercial Master Plans',
       'Change of Use Applications',
@@ -36,10 +35,7 @@ const services = [
       'Concept Development',
       'Detailed Planning',
       'Approval & Implementation'
-    ],
-    pricing: 'From KES 150,000',
-    timeline: '2-6 weeks',
-    certifications: ['Registered Planners', 'County Approved']
+    ]
   },
   {
     id: 'eia',
@@ -47,7 +43,6 @@ const services = [
     subtitle: 'NEMA Licensed Environmental Services',
     description: 'Ensure your project meets all environmental standards with our NEMA-licensed EIA services. We provide comprehensive environmental assessments that guarantee compliance and sustainability.',
     icon: '🌍',
-    gradient: 'from-ups-green-500 to-ups-green-600',
     features: [
       'Full Environmental Impact Studies',
       'NEMA License Applications',
@@ -68,10 +63,7 @@ const services = [
       'Impact Assessment',
       'Mitigation Measures',
       'NEMA Submission & Approval'
-    ],
-    pricing: 'From KES 200,000',
-    timeline: '4-8 weeks',
-    certifications: ['NEMA Licensed', 'EIA Certified Experts']
+    ]
   },
   {
     id: 'ea',
@@ -79,7 +71,6 @@ const services = [
     subtitle: 'Compliance & Performance Monitoring',
     description: 'Maintain environmental compliance with our thorough environmental audit services. We help existing projects stay compliant and identify improvement opportunities.',
     icon: '📊',
-    gradient: 'from-primary to-ups-blue-500',
     features: [
       'Environmental Compliance Audits',
       'Performance Monitoring',
@@ -100,10 +91,7 @@ const services = [
       'Data Collection & Analysis',
       'Report Generation',
       'Follow-up & Monitoring'
-    ],
-    pricing: 'From KES 100,000',
-    timeline: '1-3 weeks',
-    certifications: ['Environmental Auditors', 'NEMA Approved']
+    ]
   },
   {
     id: 'gis',
@@ -111,7 +99,6 @@ const services = [
     subtitle: 'Advanced Geospatial Solutions',
     description: 'Leverage cutting-edge GIS technology for precise mapping and spatial analysis. Our advanced systems provide accurate data for informed decision-making.',
     icon: '🗺️',
-    gradient: 'from-ups-green-500 to-primary',
     features: [
       'Topographical Mapping',
       'Boundary Surveys',
@@ -132,10 +119,7 @@ const services = [
       'Data Processing',
       'Map Production',
       'Quality Assurance & Delivery'
-    ],
-    pricing: 'From KES 80,000',
-    timeline: '1-4 weeks',
-    certifications: ['Licensed Surveyors', 'GIS Certified']
+    ]
   },
   {
     id: 'subdivisions',
@@ -143,7 +127,6 @@ const services = [
     subtitle: 'Property Development Solutions',
     description: 'Professional land subdivision services with complete legal documentation. We handle the entire process from planning to final approval.',
     icon: '📐',
-    gradient: 'from-ups-blue-600 to-ups-green-500',
     features: [
       'Property Subdivision Planning',
       'Legal Documentation',
@@ -164,10 +147,7 @@ const services = [
       'Documentation Preparation',
       'Approval Applications',
       'Final Registration'
-    ],
-    pricing: 'From KES 120,000',
-    timeline: '3-8 weeks',
-    certifications: ['Licensed Surveyors', 'Legal Compliance']
+    ]
   },
   {
     id: 'printing',
@@ -175,7 +155,6 @@ const services = [
     subtitle: 'Professional Printing Services',
     description: 'High-quality large format printing from A4 to A0. Perfect for blueprints, maps, CAD drawings, and professional presentations.',
     icon: '🖨️',
-    gradient: 'from-primary to-ups-blue-600',
     features: [
       'A4 to A0 Format Printing',
       'Blueprint & Technical Drawings',
@@ -196,10 +175,7 @@ const services = [
       'Printing & Finishing',
       'Quality Control',
       'Delivery or Pickup'
-    ],
-    pricing: 'From KES 500 per print',
-    timeline: '1-2 days',
-    certifications: ['Professional Printing', 'Quality Guaranteed']
+    ]
   }
 ]
 
@@ -263,61 +239,61 @@ const testimonials = [
 export default function ServicesPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-ups-blue-500 via-primary to-ups-green-500 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 text-white overflow-hidden">
-        {/* Animated Background */}
-        <div className="absolute inset-0 opacity-20 dark:opacity-30">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white dark:bg-ups-green-400 rounded-full mix-blend-soft-light animate-pulse"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-yellow-300 dark:bg-primary rounded-full mix-blend-soft-light animate-pulse delay-1000"></div>
+      {/* Hero Section - Black & White */}
+      <section className="relative bg-gradient-to-br from-black via-gray-900 to-gray-800 dark:from-black dark:via-gray-900 dark:to-gray-800 text-white overflow-hidden">
+        {/* Minimalist Background Elements */}
+        <div className="absolute inset-0 opacity-5 dark:opacity-10">
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white rounded-full mix-blend-soft-light animate-pulse"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-gray-300 rounded-full mix-blend-soft-light animate-pulse delay-1000"></div>
         </div>
 
-        {/* Dark Mode Glowing Circles */}
-        <div className="hidden dark:block absolute inset-0 opacity-40">
-          <div className="absolute top-32 right-32 w-72 h-72 border-2 border-ups-green-400 rounded-full animate-pulse" style={{boxShadow: '0 0 80px rgba(34, 197, 94, 0.2)'}}></div>
-          <div className="absolute bottom-40 left-40 w-48 h-48 border border-primary rounded-full animate-pulse delay-700" style={{boxShadow: '0 0 60px rgba(56, 189, 248, 0.15)'}}></div>
+        {/* Glowing Border Circles */}
+        <div className="absolute inset-0 opacity-20 dark:opacity-30">
+          <div className="absolute top-32 right-32 w-72 h-72 border-2 border-white rounded-full animate-pulse" style={{boxShadow: '0 0 80px rgba(255, 255, 255, 0.1)'}}></div>
+          <div className="absolute bottom-40 left-40 w-48 h-48 border border-gray-400 rounded-full animate-pulse delay-700" style={{boxShadow: '0 0 60px rgba(255, 255, 255, 0.05)'}}></div>
         </div>
 
         <div className="relative container-custom section-padding">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-white/20 dark:bg-gray-800/40 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-white/10 dark:border-ups-green-400/20">
-              <Star className="w-5 h-5 text-yellow-300 dark:text-ups-green-400" />
-              <span className="font-semibold">Complete Planning & Environmental Solutions</span>
+            <div className="inline-flex items-center gap-2 bg-white/10 dark:bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border-2 border-white/30 dark:border-white/30">
+              <Star className="w-5 h-5 text-white" />
+              <span className="font-semibold text-white">Complete Planning & Environmental Solutions</span>
             </div>
 
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="block">Professional Services</span>
-              <span className="block bg-gradient-to-r from-yellow-300 to-green-300 bg-clip-text text-transparent">
+              <span className="block text-white">Professional Services</span>
+              <span className="block text-white border-b-4 border-white/30 dark:border-white/50 pb-2 mt-2">
                 That Deliver Results
               </span>
             </h1>
 
-            <p className="text-xl md:text-2xl text-blue-100 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-gray-300 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
               From master planning to environmental compliance, we provide comprehensive solutions 
               for all your development needs in Nairobi and beyond.
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
-                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">6</div>
-                <div className="text-sm">Core Services</div>
+              <div className="bg-white/10 dark:bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border-2 border-white/30 dark:border-white/30">
+                <div className="text-2xl font-bold text-white">6</div>
+                <div className="text-sm text-gray-300">Core Services</div>
               </div>
-              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
-                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">500+</div>
-                <div className="text-sm">Projects</div>
+              <div className="bg-white/10 dark:bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border-2 border-white/30 dark:border-white/30">
+                <div className="text-2xl font-bold text-white">500+</div>
+                <div className="text-sm text-gray-300">Projects</div>
               </div>
-              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
-                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">100%</div>
-                <div className="text-sm">Compliance</div>
+              <div className="bg-white/10 dark:bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border-2 border-white/30 dark:border-white/30">
+                <div className="text-2xl font-bold text-white">100%</div>
+                <div className="text-sm text-gray-300">Compliance</div>
               </div>
-              <div className="bg-white/10 dark:bg-gray-800/30 backdrop-blur-sm rounded-xl p-4 text-center border border-white/10 dark:border-ups-green-400/20">
-                <div className="text-2xl font-bold text-yellow-300 dark:text-ups-green-400">24/7</div>
-                <div className="text-sm">Support</div>
+              <div className="bg-white/10 dark:bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center border-2 border-white/30 dark:border-white/30">
+                <div className="text-2xl font-bold text-white">24/7</div>
+                <div className="text-sm text-gray-300">Support</div>
               </div>
             </div>
 
             <Link
               href="#services"
-              className="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-colors shadow-lg"
+              className="inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-200 transition-colors shadow-lg border-2 border-transparent hover:border-gray-300"
             >
               Explore Our Services
               <ArrowRight className="w-5 h-5" />
@@ -326,12 +302,13 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Services Grid */}
-      <section id="services" className="section-padding bg-gray-50 dark:bg-gray-900">
+      {/* Services Grid - Light Gray Background */}
+      <section id="services" className="section-padding bg-gray-100 dark:bg-gray-900">
         <div className="container-custom">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+            <h2 className="text-3xl md:text-5xl font-bold text-black dark:text-white mb-4 relative">
               Complete Service Portfolio
+              <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-black dark:bg-white"></div>
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
               Everything you need for successful development projects, from initial planning to final approvals
@@ -343,45 +320,30 @@ export default function ServicesPage() {
               <div
                 key={service.id}
                 id={service.id}
-                className="group bg-white dark:bg-gray-800 rounded-3xl shadow-xl hover:shadow-2xl dark:hover:shadow-ups-green-500/10 transition-all duration-500 overflow-hidden border border-gray-100 dark:border-gray-700 hover:-translate-y-1"
+                className="group bg-white dark:bg-gray-800 rounded-3xl shadow-xl hover:shadow-2xl dark:hover:shadow-white/10 transition-all duration-500 overflow-hidden border-2 border-gray-200 dark:border-gray-700 hover:border-black dark:hover:border-white hover:-translate-y-1"
               >
-                {/* Header */}
-                <div className={`bg-gradient-to-r ${service.gradient} text-white p-8`}>
+                {/* Header - Black Background */}
+                <div className="bg-black dark:bg-gradient-to-r dark:from-black dark:to-gray-800 text-white p-8 border-b-2 border-gray-200 dark:border-gray-600">
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="text-4xl">{service.icon}</div>
+                    <div className="text-4xl bg-white dark:bg-gray-800 rounded-full w-16 h-16 flex items-center justify-center">{service.icon}</div>
                     <div>
-                      <h3 className="text-2xl font-bold">{service.title}</h3>
-                      <p className="text-blue-100">{service.subtitle}</p>
+                      <h3 className="text-2xl font-bold text-white">{service.title}</h3>
+                      <p className="text-gray-300 dark:text-gray-300 border-b border-gray-500 dark:border-gray-500 pb-1 inline-block">{service.subtitle}</p>
                     </div>
                   </div>
-                  <p className="text-blue-100 leading-relaxed">{service.description}</p>
+                  <p className="text-gray-300 dark:text-gray-300 leading-relaxed">{service.description}</p>
                 </div>
 
                 {/* Content */}
                 <div className="p-8">
-                  {/* Quick Info */}
-                  <div className="grid grid-cols-3 gap-4 mb-6 p-4 bg-gray-50 dark:bg-gray-700 rounded-xl">
-                    <div className="text-center">
-                      <div className="font-bold text-primary">{service.pricing}</div>
-                      <div className="text-xs text-gray-600 dark:text-gray-400">Starting Price</div>
-                    </div>
-                    <div className="text-center">
-                      <div className="font-bold text-ups-green-600">{service.timeline}</div>
-                      <div className="text-xs text-gray-600 dark:text-gray-400">Timeline</div>
-                    </div>
-                    <div className="text-center">
-                      <div className="font-bold text-ups-blue-600 dark:text-ups-blue-400">Certified</div>
-                      <div className="text-xs text-gray-600 dark:text-gray-400">Professionals</div>
-                    </div>
-                  </div>
 
                   {/* Features */}
                   <div className="mb-6">
-                    <h4 className="font-semibold text-gray-900 dark:text-white mb-3">What's Included:</h4>
+                    <h4 className="font-semibold text-black dark:text-white mb-3 border-b-2 border-gray-200 dark:border-gray-600 pb-1">What's Included:</h4>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
                       {service.features.map((feature, idx) => (
                         <div key={idx} className="flex items-center gap-2">
-                          <CheckCircle className="w-4 h-4 text-ups-green-500 flex-shrink-0" />
+                          <CheckCircle className="w-4 h-4 text-black dark:text-white flex-shrink-0" />
                           <span className="text-sm text-gray-700 dark:text-gray-300">{feature}</span>
                         </div>
                       ))}
@@ -390,11 +352,11 @@ export default function ServicesPage() {
 
                   {/* Benefits */}
                   <div className="mb-6">
-                    <h4 className="font-semibold text-gray-900 dark:text-white mb-3">Key Benefits:</h4>
+                    <h4 className="font-semibold text-black dark:text-white mb-3 border-b-2 border-gray-200 dark:border-gray-600 pb-1">Key Benefits:</h4>
                     <div className="grid grid-cols-2 gap-2">
                       {service.benefits.map((benefit, idx) => (
                         <div key={idx} className="flex items-center gap-2">
-                          <Zap className="w-4 h-4 text-primary flex-shrink-0" />
+                          <Zap className="w-4 h-4 text-black dark:text-white flex-shrink-0" />
                           <span className="text-sm text-gray-700 dark:text-gray-300">{benefit}</span>
                         </div>
                       ))}
@@ -405,13 +367,13 @@ export default function ServicesPage() {
                   <div className="flex flex-col sm:flex-row gap-3">
                     <Link
                       href="/contact"
-                      className="flex-1 bg-primary text-white px-6 py-3 rounded-full font-semibold text-center hover:bg-primary/90 transition-colors"
+                      className="flex-1 bg-black dark:bg-white text-white dark:text-black px-6 py-3 rounded-full font-semibold text-center hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors border-2 border-transparent hover:border-gray-600 dark:hover:border-gray-400"
                     >
                       Get Quote
                     </Link>
                     <Link
                       href="/contact"
-                      className="flex-1 border-2 border-primary text-primary dark:text-primary px-6 py-3 rounded-full font-semibold text-center hover:bg-primary hover:text-white dark:hover:text-white transition-colors"
+                      className="flex-1 border-2 border-black dark:border-white text-black dark:text-white px-6 py-3 rounded-full font-semibold text-center hover:bg-black dark:hover:bg-white hover:text-white dark:hover:text-black transition-colors"
                     >
                       Learn More
                     </Link>
@@ -423,12 +385,13 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Why Choose Us */}
+      {/* Why Choose Us - Pure White */}
       <section className="section-padding bg-white dark:bg-gray-900">
         <div className="container-custom">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-black dark:text-white mb-4 relative">
               Why Choose UPS Consulting?
+              <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-black dark:bg-white"></div>
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
               We combine technical expertise with local knowledge to deliver exceptional results
@@ -439,12 +402,12 @@ export default function ServicesPage() {
             {whyChooseUs.map((item, index) => (
               <div
                 key={index}
-                className="group text-center p-8 rounded-2xl border border-gray-100 dark:border-gray-700 hover:shadow-lg dark:hover:shadow-ups-green-500/10 transition-all duration-300 hover:-translate-y-1 bg-white dark:bg-gray-800"
+                className="group text-center p-8 rounded-2xl border-2 border-gray-200 dark:border-gray-700 hover:shadow-lg dark:hover:shadow-white/10 transition-all duration-300 hover:-translate-y-1 bg-white dark:bg-gray-800 hover:border-black dark:hover:border-white"
               >
-                <div className="w-16 h-16 bg-primary/10 dark:bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 dark:group-hover:bg-primary/30 transition-colors">
-                  <item.icon className="w-8 h-8 text-primary" />
+                <div className="w-16 h-16 bg-black dark:bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-gray-800 dark:group-hover:bg-gray-200 transition-colors">
+                  <item.icon className="w-8 h-8 text-white dark:text-black" />
                 </div>
-                <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-3">{item.title}</h3>
+                <h3 className="text-lg font-bold text-black dark:text-white mb-3 border-b border-gray-200 dark:border-gray-600 pb-1">{item.title}</h3>
                 <p className="text-gray-600 dark:text-gray-300">{item.description}</p>
               </div>
             ))}
@@ -452,12 +415,13 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="section-padding bg-gray-50 dark:bg-gray-900">
+      {/* Testimonials - Light Gray */}
+      <section className="section-padding bg-gray-100 dark:bg-gray-900">
         <div className="container-custom">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-black dark:text-white mb-4 relative">
               What Our Clients Say
+              <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-black dark:bg-white"></div>
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300">
               Real feedback from satisfied clients across Nairobi and Central Kenya
@@ -468,18 +432,18 @@ export default function ServicesPage() {
             {testimonials.map((testimonial, index) => (
               <div
                 key={index}
-                className="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl dark:hover:shadow-ups-green-500/10 transition-shadow border border-gray-100 dark:border-gray-700"
+                className="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl dark:hover:shadow-white/10 transition-all duration-300 border-2 border-gray-200 dark:border-gray-700 hover:border-black dark:hover:border-white hover:-translate-y-1"
               >
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+                    <Star key={i} className="w-5 h-5 text-black dark:text-white fill-current" />
                   ))}
                 </div>
                 <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">"{testimonial.content}"</p>
-                <div>
-                  <div className="font-semibold text-gray-900 dark:text-white">{testimonial.name}</div>
+                <div className="border-t-2 border-gray-200 dark:border-gray-600 pt-4">
+                  <div className="font-semibold text-black dark:text-white">{testimonial.name}</div>
                   <div className="text-sm text-gray-600 dark:text-gray-400">{testimonial.role}</div>
-                  <div className="text-sm text-primary">{testimonial.company}</div>
+                  <div className="text-sm text-black dark:text-white font-medium">{testimonial.company}</div>
                 </div>
               </div>
             ))}
@@ -487,24 +451,27 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-padding bg-gradient-to-r from-primary to-ups-green-500 text-white">
+      {/* CTA Section - Black Background */}
+      <section className="section-padding bg-black dark:bg-black text-white">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center relative">
+            {/* Top border decoration */}
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-white"></div>
+            
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Ready to Start Your Project?
             </h2>
-            <p className="text-xl text-blue-100 mb-8">
+            <p className="text-xl text-gray-300 dark:text-gray-300 mb-8">
               Get a free consultation and detailed quote for your planning, environmental, or surveying needs
             </p>
             
             <div className="flex flex-col md:flex-row gap-6 justify-center items-center mb-8">
-              <div className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-yellow-300" />
-                <span>+254 712 571 118</span>
+              <div className="flex items-center gap-3 p-3 rounded-lg border border-white/30">
+                <Phone className="w-5 h-5 text-white" />
+                <span>+254 714 259 968</span>
               </div>
-              <div className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-yellow-300" />
+              <div className="flex items-center gap-3 p-3 rounded-lg border border-white/30">
+                <Mail className="w-5 h-5 text-white" />
                 <span>info@upsconsulting.co.ke</span>
               </div>
             </div>
@@ -512,17 +479,20 @@ export default function ServicesPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-colors shadow-lg"
+                className="bg-white text-black px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-200 transition-colors shadow-lg border-2 border-transparent hover:border-gray-300"
               >
                 Get Free Quote
               </Link>
               <Link
-                href="tel:+254712571118"
-                className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-primary transition-colors"
+                href="tel:+254714259968"
+                className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-black transition-colors"
               >
                 Call Now
               </Link>
             </div>
+            
+            {/* Bottom border decoration */}
+            <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-white"></div>
           </div>
         </div>
       </section>
