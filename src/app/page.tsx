@@ -257,7 +257,7 @@ export default function HomePage() {
                     </div>
                     <div className="flex items-center gap-3 p-2 rounded-lg border border-white/20 dark:border-gray-600/30">
                       <Mail className="w-5 h-5 text-white" />
-                      <span>info@upsconsulting.co.ke</span>
+                      <span>upslargeformat@gmail.com</span>
                     </div>
                     <div className="flex items-start gap-3 p-2 rounded-lg border border-white/20 dark:border-gray-600/30">
                       <MapPin className="w-5 h-5 text-white mt-1" />

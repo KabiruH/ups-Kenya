@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   url: "https://upsconsulting.co.ke", // Update with actual domain
   ogImage: "/images/og-image.jpg",
   links: {
-    email: "info@upsconsulting.co.ke", // Update with actual email
+    email: "upslargeformat@gmail.com", // Update with actual email
     phone: "+254 714 259 968", // Update with actual phone
     address: "Ruiru Town, CK Business Center, 4th Floor Room No 165"
   },

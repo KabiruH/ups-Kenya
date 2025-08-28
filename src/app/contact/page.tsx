@@ -24,8 +24,8 @@ const contactMethods = [
         icon: Mail,
         title: 'Email Us',
         description: 'Send us your project details',
-        value: 'info@upsconsulting.co.ke',
-        action: 'mailto:info@upsconsulting.co.ke',
+        value: 'upslargeformat@gmail.com',
+        action: 'mailto:upslargeformat@gmail.com',
         gradient: 'from-gray-600 to-gray-700',
         available: '24/7 Response'
     },
